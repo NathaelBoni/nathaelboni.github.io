@@ -1,1 +1,120 @@
-Under construction...
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nathael Boni, Tech Lead</title>
+<meta name="description" content="Nathael Boni is a Tech Lead who works with AWS, performance and product delivery.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0f1220;--card:#1a1f33;--line:#2d3452;--ink:#eef0fa;--soft:#a5acc9;--lime:#c8f560;--violet:#7c6cff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 1rem/1.55 Sora,system-ui,sans-serif;padding:1.25rem}
+main{max-width:68rem;margin:auto;display:grid;gap:1rem;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-flow:dense}
+.c{background:radial-gradient(22rem circle at var(--x,-50%) var(--y,-50%),#7c6cff38,transparent 60%),var(--card);border:1px solid var(--line);border-radius:1.5rem;padding:1.5rem;overflow:hidden;transition:transform .2s,border-color .2s}
+.c:hover{transform:translateY(-3px);border-color:var(--violet)}
+.w2{grid-column:span 2}.w4{grid-column:span 4}.h2{grid-row:span 2}
+h1{font-size:clamp(2.4rem,6vw,3.8rem);line-height:1.05;font-weight:800;margin:1.25rem 0 1rem}
+h2{font-size:1rem;margin-bottom:.75rem}
+p,li,small{color:var(--soft)}
+.mono{width:4rem;height:4rem;border-radius:50%;background:var(--lime);color:var(--bg);display:grid;place-items:center;font-weight:800}
+a{color:var(--ink)}
+.btn,button{font:600 .9rem Sora,system-ui,sans-serif;background:none;color:var(--ink);border:1px solid var(--line);border-radius:2rem;padding:.55rem 1rem;cursor:pointer;text-decoration:none;display:inline-block;margin:.75rem .4rem 0 0}
+.go{background:var(--lime);color:var(--bg);border-color:var(--lime)}
+a.btn{border-width:2px;transition:border-color .2s}
+a.btn:hover{border-color:var(--lime)}
+a.go:hover{border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.track{display:flex;width:max-content;animation:run 25s linear infinite}
+.track span{white-space:nowrap;border:1px solid var(--line);border-radius:2rem;padding:.4rem 1rem;margin-right:.6rem}
+.c:hover .track{animation-play-state:paused}
+@keyframes run{to{transform:translateX(-50%)}}
+.time{font-size:2rem;font-weight:800;margin-bottom:.5rem}
+ol{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);margin:1rem 0}
+li{position:relative;border-top:2px solid var(--violet);padding:1.25rem 1rem 0 0}
+li::before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;border-radius:50%;background:var(--violet)}
+li b{display:block;color:var(--ink)}
+.now::before{background:var(--lime);box-shadow:0 0 0 5px #c8f56033}
+.next{border-top-style:dashed}
+.next::before{background:var(--card);border:2px dashed var(--lime)}
+.next b{color:var(--lime)}
+@media(max-width:52rem){ol{grid-template-columns:1fr}li{border-top:0;border-left:2px solid var(--violet);padding:0 0 1.25rem 1.5rem}li::before{top:4px;left:-8px}.next{border-left-style:dashed}}
+#project{min-height:9rem}
+#plink[hidden]{display:none}
+#project b{display:block;margin-bottom:.5rem}
+@media(max-width:52rem){main{grid-template-columns:repeat(2,minmax(0,1fr))}.w4{grid-column:span 2}}
+@media(max-width:34rem){main{display:flex;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.track{flex-wrap:wrap;width:auto}}
+.c:has(#project){display:flex;flex-direction:column}
+#plink{align-self:flex-start}
+#pcount{margin-top:auto;padding-top:.75rem}
+</style>
+</head>
+<body>
+<main>
+<section class="c w2 h2">
+  <div class="mono" aria-hidden="true">NB</div>
+  <h1>Hi, I’m Nathael</h1>
+  <p>I design and improve software systems, with a focus on performance, automation and reliable delivery. I also lead developers through hard technical problems.</p>
+</section>
+
+<section class="c h2">
+  <h2>My time, your time</h2>
+  <small>Me (Brasília)</small><div class="time" id="time">--:--</div>
+  <small>You</small><div class="time" id="yours">--:--</div>
+  <p id="diff"></p>
+</section>
+
+<section class="c h2">
+  <h2>Side projects</h2>
+  <div id="project"><b id="ptitle">Tennis Players Database</b><p id="ptext">Player data for scouts, with a web scraper and an API.</p></div>
+  <a class="btn" id="plink" target="_blank" rel="noopener" hidden>View project</a>
+  <small id="pcount"></small>
+</section>
+
+<section class="c w4">
+  <h2>Tools I work with</h2>
+  <div style="overflow:hidden"><div class="track" id="track"><span>C#</span><span>Python</span><span>JavaScript</span><span>Java</span><span>Ruby</span><span>EC2</span><span>RDS</span><span>ElastiCache</span><span>OpenSearch</span><span>CodeDeploy</span><span>CloudWatch</span><span>Datadog</span><span>Sentry</span><span>GitHub Actions</span></div></div>
+</section>
+
+<section class="c w4">
+  <h2>My path</h2>
+  <ol>
+    <li><small>2012</small><b>Started Computer Engineering at UNIFEI</b></li>
+    <li><small>2017</small><b>Software Engineer</b></li>
+    <li><small>2021</small><b>Senior Software Engineer</b></li>
+    <li class="now"><small>2025</small><b>Tech Lead</b></li>
+  </ol>
+</section>
+
+<section class="c w4">
+  <h2>Say hello</h2>
+  <p>nathaelboni@gmail.com</p>
+  <a class="btn go" href="mailto:nathaelboni@gmail.com">Email me</a>
+  <a class="btn" href="https://www.linkedin.com/in/nathael-boni">LinkedIn</a>
+  <a class="btn" href="Nathael_Boni_CV.pdf" download>Download CV</a>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+document.querySelectorAll('.c').forEach(c=>c.onpointermove=e=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')});
+const fmt=(d,z)=>d.toLocaleTimeString('en-GB',{timeZone:z,hour:'2-digit',minute:'2-digit'});
+const tick=()=>{const d=new Date(),z='America/Sao_Paulo';
+$('time').textContent=fmt(d,z);$('yours').textContent=fmt(d);
+const h=Math.round((new Date(d.toLocaleString('en-US',{timeZone:z}))-new Date(d.toLocaleString('en-US')))/60000)/60;
+$('diff').textContent=h?`I’m ${Math.abs(h)}h ${h>0?'ahead of':'behind'} you.`:'We share the same time.'};
+tick();setInterval(tick,10000);
+[...$('track').children].forEach(s=>{const c=s.cloneNode(true);c.setAttribute('aria-hidden','true');$('track').append(c)});
+// Side projects: replace the samples with your own. Format: [title, description, link]. The link is optional.
+const projects=[
+['Tennis Players Database','Player data for scouts, with a web scraper and an API.'],
+['Hardware Monitor','An Arduíno dashboard to show my PC temperatures', 'https://github.com/NathaelBoni/hardware-monitor'],
+['Companion for DorfRomantik','An unnoficial scoreboard for the game DorfRomantik']
+];
+let p=0;
+const show=()=>{const [t,d,url]=projects[p];$('plink').hidden=!url;if(url)$('plink').href=url;else $('plink').removeAttribute('href');$('ptitle').textContent=t;$('ptext').textContent=d;$('pcount').textContent=`${p+1} of ${projects.length}`};
+show();
+setInterval(()=>{if(!$('project').parentElement.matches(':hover,:focus-within')){p=(p+1)%projects.length;show()}},4000);
+</script>
+</body>
+</html>
